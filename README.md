@@ -1,16 +1,13 @@
-## Hi there 👋
+### Alp Unsal
+**ML Researcher @ Vector Institute | Building LiveMock.ai**
 
-<!--
-**AlpUnsal/AlpUnsal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Current Focus:** Anti-aging Research, Computational Neuroscience & Real-time Voice AI.
+- **Education:** Dual Degree in CS + Business (HBA) @ Western & Ivey.
+- **Building:** Co-founder of [LiveMock.ai](https://livemock.ai/). Winner of York AI & UofT NeuroHack.
+- **Leadership:** Ex-President of Western Cyber Society (800+ members).
 
-Here are some ideas to get you started:
+#### Tech Stack
+`Python` `Bash` `Javascript` `PyTorch` `TensorFlow` `Next.js` `Supabase` `Docker` `blah` `blah` `blah`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Connect
+[LinkedIn](https://www.linkedin.com/in/alpunsal/) • [Email](mailto:aunsal.hba2027@ivey.ca)
