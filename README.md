@@ -1,9 +1,9 @@
 ### Alp Unsal
-**ML Researcher @ Vector Institute | Building LiveMock.ai**
+**ML Researcher @ Vector Institute**
 
-- **Current Focus:** Anti-aging Research, Reinforcement Learning & Real-time Voice AI.
-- **Education:** Dual Degree in CS + Business (HBA) @ Western & Ivey.
-- **Building:** Co-founder of [LiveMock.ai](https://livemock.ai/). Winner of York AI & UofT NeuroHack.
+- **Current Focus:** ML in Drug Discovery & a little bit of this & a little bit of that
+- **Education:** Dual Degree in CS + Business (HBA) @ Western/Ivey.
+- **Building:** Co-founder of [LiveMock.ai](https://livemock.ai/) (Acquired). Won UofT NeuroHack & York MedAI Hackathon.
 - **Leadership:** Previous President of Western Cyber Society (800+ members).
 
 #### Tech Stack
